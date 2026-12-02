@@ -1,6 +1,6 @@
 # Safely Track
 
-> Safely Track is software for safety and EHS consulting firms that serve many clients. One system runs the work a consulting firm already does: winning the work, staffing it, capturing the site walk, delivering each client's report in that client's format, getting hazards fixed with proof, and billing the client. Loss control teams and in-house safety teams use the field reporting and closeout parts on their own.
+> Safely Track is safety consulting software: software for safety and EHS consulting firms that serve many clients. One system runs the work a consulting firm already does: winning the work, staffing it, capturing the site walk, delivering each client's report in that client's format, getting hazards fixed with proof, and billing the client. Loss control teams and in-house safety teams use the field reporting and closeout parts on their own.
 
 Safely Track, LLC. Website: https://usesafelytrack.com
 
