@@ -37,6 +37,7 @@ Templates are built from the firm's existing forms, so the field team sees famil
 
 - Pricing is not published. It is quoted per firm after a demo on the firm's own reports.
 - There is no free plan or self-serve signup. A firm can start with a pilot on a live client.
+- Contact: email thomas@usesafelytrack.com, or see https://usesafelytrack.com/contact.html
 - Book a 30-minute demo directly: https://calendly.com/thomas-usesafelytrack/30min
 - Or request a demo or pilot with a short form (name, company, work email, optional phone): https://usesafelytrack.com/get-started.html
 - To ask for a pilot specifically: https://usesafelytrack.com/get-started.html?interest=pilot#pilot
