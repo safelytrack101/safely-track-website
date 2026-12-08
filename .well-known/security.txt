@@ -1,0 +1,7 @@
+# Safely Track vulnerability disclosure. Policy: https://usesafelytrack.com/security
+# Please do not share details of an unfixed issue publicly.
+Contact: mailto:thomas@usesafelytrack.com
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en
+Policy: https://usesafelytrack.com/security
+Canonical: https://usesafelytrack.com/.well-known/security.txt

@@ -26,6 +26,7 @@ const PAGES = [
   ['quiz.html', 'monthly', '0.6'],
   ['whitepaper.html', 'monthly', '0.6'],
   ['privacy', 'yearly', '0.3'],
+  ['security', 'yearly', '0.3'],
   ['resources/ehs-guide/', 'monthly', '0.5'],
   ['resources/ehs-guide/consultant/', 'monthly', '0.5'],
   ['resources/ehs-guide/loss-control/', 'monthly', '0.5'],
