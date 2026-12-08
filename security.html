@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script src="assets/analytics.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Security and Vulnerability Disclosure | Safely Track</title>
+<meta name="description" content="How to report a security vulnerability in Safely Track, how fast we respond, and our safe harbor for good-faith research.">
+<link rel="canonical" href="https://usesafelytrack.com/security">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Safely Track">
+<meta property="og:title" content="Safely Track Security and Vulnerability Disclosure">
+<meta property="og:description" content="How to report a security vulnerability to Safely Track.">
+<meta property="og:url" content="https://usesafelytrack.com/security">
+<meta property="og:image" content="https://usesafelytrack.com/assets/social-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://usesafelytrack.com/assets/social-share.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="blog/blog.css">
+<style>
+.post-hero .meta { font-size: 13px; color: var(--on-dark-dim); margin-bottom: 14px; }
+.post table { width: 100%; border-collapse: collapse; margin: 8px 0 24px; font-size: 15px; }
+.post th, .post td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--gray-2); color: #3a3a40; }
+.post th { font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); }
+.post td:first-child { font-weight: 600; color: var(--text); white-space: nowrap; }
+.post td a { color: var(--orange); }
+@media (max-width: 600px) { .post td:first-child { white-space: normal; } }
+</style>
+<link rel="stylesheet" href="assets/site-chrome.css">
+<script src="assets/site-chrome.js" defer></script>
+</head>
+<body>
+
+<!-- site-header:start -->
+<header class="st-header">
+  <nav class="st-nav" aria-label="Main">
+    <a href="index.html" class="st-logo"><img src="assets/logo-mark.png" alt="Safely Track" width="189" height="30"></a>
+    <button class="st-menu-btn" type="button" aria-expanded="false" aria-controls="st-menu"><span class="st-menu-icon" aria-hidden="true"></span><span class="st-sr">Menu</span></button>
+    <div class="st-menu" id="st-menu">
+      <div class="st-dd">
+        <button class="st-dd-btn" type="button" aria-expanded="false">Who it's for</button>
+        <div class="st-dd-panel">
+          <a href="safety-consultant-software.html"><strong>Safety consulting firms</strong><span>Field reports to invoices, across every client</span></a>
+          <a href="loss-control.html"><strong>Loss control teams</strong><span>Underwriter-ready survey reports</span></a>
+          <a href="ehs-inhouse.html"><strong>In-house safety teams</strong><span>Construction, manufacturing, food and beverage</span></a>
+          <a href="safetyculture-alternative-retail-hospitality-facilities.html"><strong>Multi-site teams</strong><span>Retail, hospitality and facilities</span></a>
+        </div>
+      </div>
+      <div class="st-dd">
+        <button class="st-dd-btn" type="button" aria-expanded="false">Product</button>
+        <div class="st-dd-panel">
+          <a href="index.html#how-it-works"><strong>How it works</strong><span>The ten steps a consulting firm runs</span></a>
+          <a href="index.html#ai-reports"><strong>Field reports and proof of fix</strong><span>Photos and voice in, client report out</span></a>
+          <a href="safety-training-software.html"><strong>Safety training courses</strong><span>Turn your decks into narrated courses</span></a>
+          <a href="safety-bench.html"><strong>Safety Bench</strong><span>Find available safety professionals</span></a>
+          <a href="back-office-for-safety-consulting-firms.html"><strong>Back office, run for you</strong><span>Schedules, timesheets and invoices on deadline</span></a>
+        </div>
+      </div>
+      <div class="st-dd">
+        <button class="st-dd-btn" type="button" aria-expanded="false">Compare</button>
+        <div class="st-dd-panel">
+          <a href="software-for-safety-consulting-firms.html"><strong>SafetyCulture + monday.com</strong><span>Two tools or one system, for consulting firms</span></a>
+          <a href="safetyculture-alternative.html"><strong>SafetyCulture</strong><span>For safety consulting firms</span></a>
+          <a href="sitedocs-alternative.html"><strong>SiteDocs</strong><span>For safety consulting firms</span></a>
+          <a href="safety-reports-alternative.html"><strong>Safety Reports</strong><span>For consulting firms and loss control</span></a>
+          <a href="lc360-alternative.html"><strong>LC360</strong><span>For loss control teams</span></a>
+          <a href="spotrisk-alternative.html"><strong>SpotRisk</strong><span>For inspection firms and loss control</span></a>
+        </div>
+      </div>
+      <a class="st-link" href="blog/">Blog</a>
+      <a class="st-link" href="contact.html">Contact</a>
+      <a class="st-link st-login" href="https://app.usesafelytrack.com">Log in</a>
+      <a class="st-cta st-cta-menu" href="https://calendly.com/thomas-usesafelytrack/30min" target="_blank" rel="noopener">Book a demo</a>
+    </div>
+    <a class="st-cta st-cta-bar" href="https://calendly.com/thomas-usesafelytrack/30min" target="_blank" rel="noopener">Book a demo</a>
+  </nav>
+</header>
+<!-- site-header:end -->
+
+<header class="post-hero band">
+  <div class="post-hero-inner">
+    <div class="meta">Effective December 8, 2026</div>
+    <h1>Security and Vulnerability Disclosure</h1>
+  </div>
+</header>
+
+<article class="post">
+  <div class="short">
+    <div class="kicker">The short version</div>
+    <p>If you think you have found a security problem in Safely Track, email <a href="mailto:thomas@usesafelytrack.com">thomas@usesafelytrack.com</a>. We acknowledge reports within 2 business days and tell you what we plan to do within 10 business days. If you act in good faith and follow this policy, we will not take legal action against you. We do not run a paid bug bounty.</p>
+  </div>
+
+  <h2>How to report</h2>
+  <p>Email <a href="mailto:thomas@usesafelytrack.com">thomas@usesafelytrack.com</a> with "Security" in the subject line. Please include:</p>
+  <ul>
+    <li>What you found and why you think it is a security issue.</li>
+    <li>The steps to reproduce it, and any proof-of-concept code or screenshots.</li>
+    <li>The URL, account or app version you tested against.</li>
+    <li>How you would like to be credited, if at all.</li>
+  </ul>
+  <p>Please do not open a public GitHub issue, post on social media, or otherwise share details of an unfixed vulnerability. A machine-readable contact file is published at <a href="/.well-known/security.txt">/.well-known/security.txt</a> on this site and on <a href="https://app.usesafelytrack.com/.well-known/security.txt">app.usesafelytrack.com</a>.</p>
+
+  <h2>What happens next</h2>
+  <ul>
+    <li><strong>Within 2 business days</strong> we confirm we have your report.</li>
+    <li><strong>Within 10 business days</strong> we tell you whether we can reproduce it and what we plan to do, with a target date for a fix.</li>
+    <li>We keep you updated while we work on it and tell you when it is fixed.</li>
+    <li>With your permission, we credit you once the fix is released.</li>
+  </ul>
+
+  <h2>Scope</h2>
+  <p>In scope:</p>
+  <ul>
+    <li>The Safely Track application at <a href="https://app.usesafelytrack.com">app.usesafelytrack.com</a>, including its API and the links it sends by email and text.</li>
+    <li>The Safely Track mobile app.</li>
+    <li>This website, usesafelytrack.com.</li>
+  </ul>
+  <p>Out of scope:</p>
+  <ul>
+    <li>Denial-of-service or load testing, and anything that degrades the service for customers.</li>
+    <li>Social engineering, phishing, or physical attacks against Safely Track, its customers or its providers.</li>
+    <li>The infrastructure of our hosting and service providers. Please report those to the provider directly.</li>
+    <li>Reports from automated scanners with no demonstrated impact, and missing best-practice settings that cannot be shown to cause harm.</li>
+  </ul>
+
+  <h2>Rules for testing</h2>
+  <ul>
+    <li>Test only against an account you own or have permission to use. If you need a test account, ask us and we will set one up.</li>
+    <li>Do not access, change or delete another customer's data. If you reach data that is not yours, stop, do not keep or share it, and tell us what you saw.</li>
+    <li>Use the minimum access needed to show the problem. Do not pivot to other systems or keep persistent access.</li>
+    <li>Give us a reasonable time to fix the issue before you disclose it publicly. We will agree a disclosure date with you; 90 days from your report is the default.</li>
+  </ul>
+
+  <h2>Safe harbor</h2>
+  <p>If you make a good-faith effort to follow this policy, we consider your research authorized. We will not pursue civil action or refer you to law enforcement for it, and if a third party takes legal action against you for research that followed this policy, we will make it known that your work was authorized. If you are unsure whether something is allowed, ask us first at <a href="mailto:thomas@usesafelytrack.com">thomas@usesafelytrack.com</a>.</p>
+  <p>This safe harbor does not cover activity that breaks the rules above, such as accessing other customers' data beyond what is needed to show a problem, or disrupting the service.</p>
+
+  <h2>Rewards</h2>
+  <p>We do not offer a paid bug bounty. We are grateful for every report, and with your permission we will credit you publicly for a valid finding.</p>
+
+  <h2>How we protect customer data</h2>
+  <p>A description of our security program is available to customers on request. Email <a href="mailto:thomas@usesafelytrack.com">thomas@usesafelytrack.com</a>. Our handling of personal information is described in our <a href="privacy">Privacy Policy</a>.</p>
+</article>
+
+<!-- site-footer:start -->
+<footer class="st-footer">
+  <div class="st-footer-inner">
+    <div class="st-footer-brand">
+      <a href="index.html" class="st-footer-logo"><img src="assets/logo-mark-light.png" alt="Safely Track" width="189" height="30"></a>
+      <p>Software for safety consulting firms, loss control teams and in-house safety teams.</p>
+      <div class="st-footer-contact" id="contact">
+        <h2>Contact us</h2>
+        <a class="st-footer-email" href="mailto:thomas@usesafelytrack.com">thomas@<wbr>usesafelytrack.com</a>
+        <p>Email goes straight to Thomas. Replies within one business day.</p>
+        <a class="st-cta" href="https://calendly.com/thomas-usesafelytrack/30min" target="_blank" rel="noopener">Book a demo</a>
+        <a class="st-footer-more" href="contact.html">More ways to reach us</a>
+      </div>
+    </div>
+    <div class="st-footer-col">
+      <h2>Who it's for</h2>
+      <ul>
+        <li><a href="safety-consultant-software.html">Safety consulting firms</a></li>
+        <li><a href="loss-control.html">Loss control teams</a></li>
+        <li><a href="ehs-inhouse.html">In-house safety teams</a></li>
+        <li><a href="safetyculture-alternative-retail-hospitality-facilities.html">Multi-site teams</a></li>
+      </ul>
+    </div>
+    <div class="st-footer-col">
+      <h2>Product</h2>
+      <ul>
+        <li><a href="index.html#how-it-works">How it works</a></li>
+        <li><a href="index.html#ai-reports">Field reports</a></li>
+        <li><a href="safety-training-software.html">Safety training courses</a></li>
+        <li><a href="safety-bench.html">Safety Bench</a></li>
+        <li><a href="back-office-for-safety-consulting-firms.html">Back office, run for you</a></li>
+      </ul>
+    </div>
+    <div class="st-footer-col">
+      <h2>Compare</h2>
+      <ul>
+        <li><a href="software-for-safety-consulting-firms.html">SafetyCulture + monday.com</a></li>
+        <li><a href="safetyculture-alternative.html">SafetyCulture alternative</a></li>
+        <li><a href="sitedocs-alternative.html">SiteDocs alternative</a></li>
+        <li><a href="safety-reports-alternative.html">Safety Reports alternative</a></li>
+        <li><a href="lc360-alternative.html">LC360 alternative</a></li>
+        <li><a href="spotrisk-alternative.html">SpotRisk alternative</a></li>
+      </ul>
+    </div>
+    <div class="st-footer-col">
+      <h2>Resources</h2>
+      <ul>
+        <li><a href="blog/">Blog</a></li>
+        <li><a href="resources/ehs-guide/">Free guides</a></li>
+        <li><a href="whitepaper.html">The Closeout Gap report</a></li>
+        <li><a href="quiz.html">AI readiness quiz</a></li>
+        <li><a href="get-started.html?interest=pilot#pilot">Start a pilot</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="st-footer-base">
+    <a href="mailto:thomas@usesafelytrack.com">thomas@usesafelytrack.com</a>
+    <a href="https://app.usesafelytrack.com">Log in</a>
+    <a href="privacy">Privacy</a>
+    <a href="security">Security</a>
+    <span>© 2026 Safely Track LLC</span>
+  </div>
+</footer>
+<!-- site-footer:end -->
+</body>
+</html>

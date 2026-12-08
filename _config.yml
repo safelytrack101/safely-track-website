@@ -1,0 +1,5 @@
+# GitHub Pages builds this site with Jekyll, which skips any path that starts
+# with a dot. security.txt (RFC 9116) must be served from /.well-known/, so
+# that folder is included explicitly. Nothing else here changes Jekyll's defaults.
+include:
+  - .well-known

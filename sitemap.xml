@@ -115,6 +115,12 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://usesafelytrack.com/security</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://usesafelytrack.com/resources/ehs-guide/</loc>
     <lastmod>2026-10-24</lastmod>
     <changefreq>monthly</changefreq>
