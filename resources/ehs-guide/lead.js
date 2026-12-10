@@ -73,7 +73,7 @@
       btn.textContent = btn.getAttribute('data-label') || 'Get the Free Guide →';
       btn.disabled = false;
       errorBox.innerHTML = 'Something went wrong sending your request. Please try again, or email ' +
-        '<a href="mailto:thomas@usesafelytrack.com">thomas@usesafelytrack.com</a>.';
+        '<a href="mailto:support@usesafelytrack.com">support@usesafelytrack.com</a>.';
       errorBox.style.display = 'block';
     }
   });
