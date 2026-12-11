@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script src="assets/analytics.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Changelog and Release Notes | Safely Track</title>
+<meta name="description" content="What changed in the Safely Track app, newest first: new features, improvements and fixes, dated by release.">
+<link rel="canonical" href="https://usesafelytrack.com/changelog">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Safely Track">
+<meta property="og:title" content="Safely Track Changelog and Release Notes">
+<meta property="og:description" content="New features, improvements and fixes in the Safely Track app, newest first.">
+<meta property="og:url" content="https://usesafelytrack.com/changelog">
+<meta property="og:image" content="https://usesafelytrack.com/assets/social-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://usesafelytrack.com/assets/social-share.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="blog/blog.css">
+<style>
+.post-hero .meta { font-size: 13px; color: var(--on-dark-dim); margin-bottom: 14px; }
+.post .months { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; padding: 0; list-style: none; }
+.post .months li { margin: 0; }
+.post .months a { display: inline-block; font-size: 13px; font-weight: 500; color: var(--text-muted); background: var(--white); border: 1px solid var(--gray-2); padding: 6px 14px; border-radius: var(--radius-pill); text-decoration: none; }
+.post .months a:hover { color: var(--text); border-color: #cfcfc8; }
+.post h2.month { scroll-margin-top: 80px; padding-bottom: 10px; border-bottom: 1px solid var(--gray-2); }
+.release { display: grid; grid-template-columns: 120px 1fr; gap: 20px; padding: 18px 0; border-bottom: 1px dashed var(--gray-2); }
+.release:last-of-type { border-bottom: none; }
+.release time { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--orange); padding-top: 4px; }
+.post .release ul { list-style: none; padding: 0; margin: 0; }
+.release li { margin-bottom: 10px; padding-left: 0; }
+.release li:last-child { margin-bottom: 0; }
+.tag { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 2px 8px; border-radius: 20px; margin-right: 8px; vertical-align: 2px; }
+.tag.new { background: var(--orange-light); color: var(--orange-dark); }
+.tag.improved { background: #EAF0FA; color: #2F5DA8; }
+.tag.fixed { background: #E9F5EF; color: #2E7D5B; }
+@media (max-width: 600px) {
+  .release { grid-template-columns: 1fr; gap: 8px; }
+  .release time { padding-top: 0; }
+}
+</style>
+<link rel="stylesheet" href="assets/site-chrome.css">
+<script src="assets/site-chrome.js" defer></script>
+</head>
+<body>
+
+<!-- site-header:start -->
+<header class="st-header">
+  <nav class="st-nav" aria-label="Main">
+    <a href="index.html" class="st-logo"><img src="assets/logo-mark.png" alt="Safely Track" width="189" height="30"></a>
+    <button class="st-menu-btn" type="button" aria-expanded="false" aria-controls="st-menu"><span class="st-menu-icon" aria-hidden="true"></span><span class="st-sr">Menu</span></button>
+    <div class="st-menu" id="st-menu">
+      <div class="st-dd">
+        <button class="st-dd-btn" type="button" aria-expanded="false">Who it's for</button>
+        <div class="st-dd-panel">
+          <a href="safety-consultant-software.html"><strong>Safety consulting firms</strong><span>Field reports to invoices, across every client</span></a>
+          <a href="loss-control.html"><strong>Loss control teams</strong><span>Underwriter-ready survey reports</span></a>
+          <a href="ehs-inhouse.html"><strong>In-house safety teams</strong><span>Construction, manufacturing, food and beverage</span></a>
+          <a href="safetyculture-alternative-retail-hospitality-facilities.html"><strong>Multi-site teams</strong><span>Retail, hospitality and facilities</span></a>
+        </div>
+      </div>
+      <div class="st-dd">
+        <button class="st-dd-btn" type="button" aria-expanded="false">Product</button>
+        <div class="st-dd-panel">
+          <a href="index.html#how-it-works"><strong>How it works</strong><span>The ten steps a consulting firm runs</span></a>
+          <a href="index.html#ai-reports"><strong>Field reports and proof of fix</strong><span>Photos and voice in, client report out</span></a>
+          <a href="safety-training-software.html"><strong>Safety training courses</strong><span>Turn your decks into narrated courses</span></a>
+          <a href="safety-bench.html"><strong>Safety Bench</strong><span>Find available safety professionals</span></a>
+          <a href="back-office-for-safety-consulting-firms.html"><strong>Back office, run for you</strong><span>Schedules, timesheets and invoices on deadline</span></a>
+        </div>
+      </div>
+      <div class="st-dd">
+        <button class="st-dd-btn" type="button" aria-expanded="false">Compare</button>
+        <div class="st-dd-panel">
+          <a href="software-for-safety-consulting-firms.html"><strong>SafetyCulture + monday.com</strong><span>Two tools or one system, for consulting firms</span></a>
+          <a href="safetyculture-alternative.html"><strong>SafetyCulture</strong><span>For safety consulting firms</span></a>
+          <a href="sitedocs-alternative.html"><strong>SiteDocs</strong><span>For safety consulting firms</span></a>
+          <a href="safety-reports-alternative.html"><strong>Safety Reports</strong><span>For consulting firms and loss control</span></a>
+          <a href="lc360-alternative.html"><strong>LC360</strong><span>For loss control teams</span></a>
+          <a href="spotrisk-alternative.html"><strong>SpotRisk</strong><span>For inspection firms and loss control</span></a>
+        </div>
+      </div>
+      <a class="st-link" href="blog/">Blog</a>
+      <a class="st-link" href="help">Help</a>
+      <a class="st-link" href="contact.html">Contact</a>
+      <a class="st-link st-login" href="https://app.usesafelytrack.com">Log in</a>
+      <a class="st-cta st-cta-menu" href="https://calendly.com/thomas-usesafelytrack/30min" target="_blank" rel="noopener">Book a demo</a>
+    </div>
+    <a class="st-cta st-cta-bar" href="https://calendly.com/thomas-usesafelytrack/30min" target="_blank" rel="noopener">Book a demo</a>
+  </nav>
+</header>
+<!-- site-header:end -->
+
+<header class="post-hero band">
+  <div class="post-hero-inner">
+    <div class="meta">Last updated December 11, 2026</div>
+    <h1>Changelog</h1>
+  </div>
+</header>
+
+<!--
+  How to update: add a new .release block at the top of the current month, newest first.
+  Write each entry in plain customer language. Leave out internal tooling, tests, demo data,
+  customer or prospect names, account-specific settings, and security work that has not been announced.
+-->
+<article class="post">
+  <div class="short">
+    <div class="kicker">About this page</div>
+    <p>New features, improvements and fixes in the Safely Track app, newest first. Each entry is dated by the day it was released. This page is updated with each release. Some changes belong to optional modules and only appear on accounts where that module is switched on.</p>
+  </div>
+
+  <ul class="months" aria-label="Jump to month">
+    <li><a href="#december-2026">December 2026</a></li>
+    <li><a href="#november-2026">November 2026</a></li>
+    <li><a href="#october-2026">October 2026</a></li>
+    <li><a href="#september-2026">September 2026</a></li>
+  </ul>
+
+  <h2 class="month" id="december-2026">December 2026</h2>
+
+  <div class="release">
+    <time datetime="2026-12-11">Dec 11</time>
+    <ul>
+      <li><span class="tag improved">Improved</span>A report you submitted while your connection was down now retries on its own as long as the page stays open, instead of waiting for you to press Submit again.</li>
+      <li><span class="tag fixed">Fixed</span>Observations you typed into a report section stay put when you collapse that section.</li>
+      <li><span class="tag improved">Improved</span>The wording of a cited standard now fills in automatically when a template is saved, and covers more standards, including NFPA, ISO and Cal/OSHA.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-12-10">Dec 10</time>
+    <ul>
+      <li><span class="tag improved">Improved</span>Report saving is more dependable: a save that stalls no longer blocks later saves or the Submit button, and if a submit does not go through, the form tells you plainly.</li>
+      <li><span class="tag fixed">Fixed</span>A Yes/No/N/A question nobody answered no longer prints as N/A. Only an N/A you chose shows as N/A.</li>
+      <li><span class="tag new">New</span>Tap a photo attached to a checklist question to see it full size, and step through the other photos from there.</li>
+      <li><span class="tag fixed">Fixed</span>Reopening a saved audit takes you straight back into the inspection, with your saved comments and photos showing.</li>
+      <li><span class="tag new">New</span>The Reports list shows the time each report was started or submitted, under its date.</li>
+      <li><span class="tag new">New</span>Toolbox talks: email a talk's link to people you pick from your roster or to any outside address, with an optional note and finish-by date.</li>
+      <li><span class="tag new">New</span>Certifications: give a worker a QR code on a printable wallet card. Anyone who scans it sees that worker's certifications and expiry dates, with no login.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-12-09">Dec 9</time>
+    <ul>
+      <li><span class="tag improved">Improved</span>Ask AI answers how-to questions based on what your own account includes, says plainly when Safely Track does not do something, and offers a button to email support when it cannot answer.</li>
+      <li><span class="tag new">New</span>A search box in the From Template picker when you start a new report.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-12-08">Dec 8</time>
+    <ul>
+      <li><span class="tag new">New</span>Each report shows whether it was sent to the client, when, by whom and to which recipients. The Reports list marks reports as Sent or Awaiting approval.</li>
+      <li><span class="tag new">New</span>A report template can require approval before reports on it are sent.</li>
+      <li><span class="tag new">New</span>A Getting started checklist for the admin of a new account: add a client, add a project, invite a team member and set up a report template, among other first steps.</li>
+      <li><span class="tag improved">Improved</span>An "+ Add member" button at the top of Settings, Team, and a "+ New client" button at the top of Clients.</li>
+      <li><span class="tag improved">Improved</span>Searching Reports matches every word you type, in any order, instead of the exact phrase.</li>
+      <li><span class="tag new">New</span>Corporate and individual memberships (for example ASSP or AGC), which can print on reports.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-12-02">Dec 2</time>
+    <ul>
+      <li><span class="tag new">New</span>A Clone button on your own report templates, so you can start a new form from an existing one.</li>
+      <li><span class="tag new">New</span>Admins can limit a report template to specific people, or leave it open to everyone on the team.</li>
+      <li><span class="tag new">New</span>When a checklist item fails, the report and PDF can print what the cited standard requires under the citation, not just the section number.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-12-01">Dec 1</time>
+    <ul>
+      <li><span class="tag fixed">Fixed</span>When creating a new login in Settings, Team fails, the message now says why (for example, the password is too short or the email is already in use).</li>
+    </ul>
+  </div>
+
+  <h2 class="month" id="november-2026">November 2026</h2>
+
+  <div class="release">
+    <time datetime="2026-11-27">Nov 27</time>
+    <ul>
+      <li><span class="tag new">New</span>Ask AI keeps your chat history, private to you, so you can go back to an earlier conversation.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-11-25">Nov 25</time>
+    <ul>
+      <li><span class="tag new">New</span>Report layout options for each template: leave N/A answers out of the report, put photos under their own section, and print a summary first.</li>
+      <li><span class="tag new">New</span>Get an email when someone in a role you choose edits a report after it was submitted.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-11-24">Nov 24</time>
+    <ul>
+      <li><span class="tag improved">Improved</span>New passwords must be at least 12 characters.</li>
+      <li><span class="tag new">New</span>A "Photos in this section" switch in the template editor, so photos print under the field they belong to.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-11-22">Nov 22</time>
+    <ul>
+      <li><span class="tag new">New</span>Find duplicate client contacts and merge them, with undo.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-11-19">Nov 19</time>
+    <ul>
+      <li><span class="tag new">New</span>Rotate an uploaded photo 90 degrees left or right.</li>
+      <li><span class="tag new">New</span>"Does not score" questions for yes/no items you ask only for the record.</li>
+      <li><span class="tag improved">Improved</span>Approvers get a link to their review queue at the top of Reports.</li>
+      <li><span class="tag improved">Improved</span>Required certifications on a project are picked from a searchable list.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-11-17">Nov 17</time>
+    <ul>
+      <li><span class="tag fixed">Fixed</span>Report PDFs no longer print an empty photo box next to a linked observation that has no photo.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-11-16">Nov 16</time>
+    <ul>
+      <li><span class="tag new">New</span>Scored reports show the overall score and rating in the app, not only on the PDF.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-11-14">Nov 14</time>
+    <ul>
+      <li><span class="tag new">New</span>An optional weekly email listing who has not submitted their reports, set up in Settings, Notifications.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-11-12">Nov 12</time>
+    <ul>
+      <li><span class="tag new">New</span>Model reports for each template: pick your best finished reports, or import past reports from PDF or Word, and AI drafts on that form follow them.</li>
+      <li><span class="tag fixed">Fixed</span>The course player no longer gets stuck on a slide whose narration fails to finish loading.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-11-11">Nov 11</time>
+    <ul>
+      <li><span class="tag new">New</span>Ask AI answers how-to questions about using Safely Track, with the exact menu path for your account.</li>
+      <li><span class="tag improved">Improved</span>Ask AI uses From and To dates for the period you ask about, with quick presets.</li>
+      <li><span class="tag improved">Improved</span>The reset password page has a "Sign in as someone else" option.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-11-09">Nov 9</time>
+    <ul>
+      <li><span class="tag improved">Improved</span>Every observation you send names the person who sent it, so the recipient knows who to answer.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-11-04">Nov 4</time>
+    <ul>
+      <li><span class="tag improved">Improved</span>Each client contact on a project has its own name field.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-11-03">Nov 3</time>
+    <ul>
+      <li><span class="tag new">New</span>Client logos on client-facing PDFs. For each client, choose your logo, the client's logo, or both side by side. Nothing you send your clients names Safely Track unless you opt in.</li>
+      <li><span class="tag new">New</span>An account time zone setting in Settings, Terminology &amp; Branding.</li>
+      <li><span class="tag fixed">Fixed</span>Photos added to a report while an earlier save was still uploading are no longer dropped.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-11-01">Nov 1</time>
+    <ul>
+      <li><span class="tag new">New</span>An optional Monday summary email for leaders: hazards found and fixed last week, what is still open, and the site that needs the most attention.</li>
+      <li><span class="tag improved">Improved</span>Analytics uses From and To dates, with presets such as Last 90 days and Year to date.</li>
+    </ul>
+  </div>
+
+  <h2 class="month" id="october-2026">October 2026</h2>
+
+  <div class="release">
+    <time datetime="2026-10-30">Oct 30</time>
+    <ul>
+      <li><span class="tag new">New</span>A "Check your report" screen before Submit shows what you are about to send and anything still missing.</li>
+      <li><span class="tag improved">Improved</span>Settings has a grouped side menu, Clients and Projects have their own pages, and two-step verification setup moved to My Profile.</li>
+      <li><span class="tag improved">Improved</span>Detail panels make room beside a list instead of covering it.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-10-29">Oct 29</time>
+    <ul>
+      <li><span class="tag new">New</span>ISO 45001, ISO 14001 and ISO 9001 internal audits in the template library.</li>
+      <li><span class="tag new">New</span>Report templates keep versions, and every report records the version it was written on.</li>
+      <li><span class="tag improved">Improved</span>Password reset emails carry Safely Track branding and come from the app.</li>
+      <li><span class="tag improved">Improved</span>The findings Review Queue shows who wrote each report and links to it.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-10-28">Oct 28</time>
+    <ul>
+      <li><span class="tag new">New</span>An Edit button on the observation page to change details or add photos, including on closed observations.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-10-23">Oct 23</time>
+    <ul>
+      <li><span class="tag improved">Improved</span>Pickers across the app are in alphabetical order, and observation list filters accept more than one value.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-10-22">Oct 22</time>
+    <ul>
+      <li><span class="tag new">New</span>Link observations from the same project onto a report that was already written.</li>
+      <li><span class="tag improved">Improved</span>Quick Capture's issue type is a dropdown of your account's issue types.</li>
+      <li><span class="tag fixed">Fixed</span>Saved photo thumbnails show again when you reopen a report to edit it.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-10-20">Oct 20</time>
+    <ul>
+      <li><span class="tag new">New</span>A Daily Report can include observations that were logged on other days.</li>
+      <li><span class="tag fixed">Fixed</span>Reports no longer lose work or photos when uploads stall on a weak signal.</li>
+      <li><span class="tag fixed">Fixed</span>A photo left in preview is saved with the observation, and photos can be added to any open observation.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-10-19">Oct 19</time>
+    <ul>
+      <li><span class="tag fixed">Fixed</span>Long photo group descriptions are no longer cut off in report PDFs.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-10-15">Oct 15</time>
+    <ul>
+      <li><span class="tag new">New</span>Single sign-on with SAML identity providers such as Okta, Duo, Microsoft Entra and Google. Safely Track sets up the connection on request.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-10-14">Oct 14</time>
+    <ul>
+      <li><span class="tag fixed">Fixed</span>Date of Inspection opens a date picker instead of a text box.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-10-09">Oct 9</time>
+    <ul>
+      <li><span class="tag improved">Improved</span>The proof-of-fix page tells the person submitting a fix that it goes to your team for review, rather than closing the item on its own.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-10-06">Oct 6</time>
+    <ul>
+      <li><span class="tag improved">Improved</span>Quick Report: mark each photo's type, see photo numbers and upload progress, and get one finding per checklist item.</li>
+      <li><span class="tag improved">Improved</span>Quick Report voice memos can be paused and resumed, and you review the transcript before generating the report.</li>
+      <li><span class="tag new">New</span>Quick Report can either leave out sections your notes did not cover or keep them marked as needing your input.</li>
+      <li><span class="tag new">New</span>"Mark all" bulk answers on the Quick Report review screen.</li>
+      <li><span class="tag improved">Improved</span>Site and visit details fill in automatically on the library audits.</li>
+      <li><span class="tag new">New</span>An option to include the text of the cited regulation under a citation, set in Settings, Rules.</li>
+      <li><span class="tag improved">Improved</span>The OSHA Top 10 Benchmark section moves to the front of the report, and is included in PDFs downloaded from the Reports list.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-10-05">Oct 5</time>
+    <ul>
+      <li><span class="tag new">New</span>An OSHA Top 10 Benchmark card on Analytics.</li>
+      <li><span class="tag improved">Improved</span>Hover over a shortened chart label to read it in full.</li>
+      <li><span class="tag fixed">Fixed</span>Findings from trashed reports and observations no longer count on Analytics.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-10-02">Oct 2</time>
+    <ul>
+      <li><span class="tag new">New</span>Eight ready-made audits in the template library, each item backed by a citation: General Industry 1910, Process Safety Management, MSHA, electric utilities, maritime, agriculture and Cal/OSHA.</li>
+      <li><span class="tag new">New</span>USACE EM 385-1-1 citations, switched on in Settings, Rules, Regulatory Citations.</li>
+      <li><span class="tag new">New</span>Summary graphs: describe the graph you want in plain words and AI adds it to your client summary report.</li>
+      <li><span class="tag fixed">Fixed</span>Certification and compliance reminder emails respect the account's email off switch.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-10-01">Oct 1</time>
+    <ul>
+      <li><span class="tag new">New</span>Client summary reports can include dashboard graphs right after the executive summary.</li>
+    </ul>
+  </div>
+
+  <h2 class="month" id="september-2026">September 2026</h2>
+
+  <div class="release">
+    <time datetime="2026-09-29">Sep 29</time>
+    <ul>
+      <li><span class="tag new">New</span>A Download button on each recorded voice memo, so a clip is never lost to a refresh.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-09-28">Sep 28</time>
+    <ul>
+      <li><span class="tag fixed">Fixed</span>Quick Report transcribes voice memos longer than about five minutes.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-09-24">Sep 24</time>
+    <ul>
+      <li><span class="tag new">New</span>Build a training course from your own PowerPoint decks: each deck becomes a module of narrated slides you can edit.</li>
+      <li><span class="tag new">New</span>"Mark all compliant" bulk answers, configurable for each report template.</li>
+      <li><span class="tag new">New</span>OSHA Top 10 Benchmark: how many of OSHA's most-cited standards a client had findings on, and whether that is trending better or worse.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-09-17">Sep 17</time>
+    <ul>
+      <li><span class="tag new">New</span>Two-step verification with an authenticator app and recovery codes. Admins can require it for their team.</li>
+      <li><span class="tag improved">Improved</span>Positive observations close as soon as they are saved, since there is nothing to fix.</li>
+      <li><span class="tag new">New</span>Pause a course and pick up on the same slide later, with each person's progress kept separate on a shared computer.</li>
+      <li><span class="tag fixed">Fixed</span>Dashboard figures count every observation, not just the first 1,000.</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <time datetime="2026-09-11">Sep 11</time>
+    <ul>
+      <li><span class="tag fixed">Fixed</span>The photo now appears in observation emails.</li>
+      <li><span class="tag fixed">Fixed</span>Password reset links sent by an admin no longer show as expired.</li>
+      <li><span class="tag fixed">Fixed</span>Renaming a project or moving it to another client no longer changes the history of a different project with the same name.</li>
+    </ul>
+  </div>
+
+  <h2>Questions about a change?</h2>
+  <p>Email <a href="mailto:support@usesafelytrack.com">support@usesafelytrack.com</a>. For how-to steps, see the <a href="help">Help center</a>. The live status of the app is at <a href="https://status.usesafelytrack.com">status.usesafelytrack.com</a>.</p>
+</article>
+
+<!-- site-footer:start -->
+<footer class="st-footer">
+  <div class="st-footer-inner">
+    <div class="st-footer-brand">
+      <a href="index.html" class="st-footer-logo"><img src="assets/logo-mark-light.png" alt="Safely Track" width="189" height="30"></a>
+      <p>Software for safety consulting firms, loss control teams and in-house safety teams.</p>
+      <div class="st-footer-contact" id="contact">
+        <h2>Contact us</h2>
+        <a class="st-footer-email" href="mailto:support@usesafelytrack.com">support@<wbr>usesafelytrack.com</a>
+        <p>Email goes straight to Thomas. Replies within one business day.</p>
+        <a class="st-cta" href="https://calendly.com/thomas-usesafelytrack/30min" target="_blank" rel="noopener">Book a demo</a>
+        <a class="st-footer-more" href="contact.html">More ways to reach us</a>
+      </div>
+    </div>
+    <div class="st-footer-col">
+      <h2>Who it's for</h2>
+      <ul>
+        <li><a href="safety-consultant-software.html">Safety consulting firms</a></li>
+        <li><a href="loss-control.html">Loss control teams</a></li>
+        <li><a href="ehs-inhouse.html">In-house safety teams</a></li>
+        <li><a href="safetyculture-alternative-retail-hospitality-facilities.html">Multi-site teams</a></li>
+      </ul>
+    </div>
+    <div class="st-footer-col">
+      <h2>Product</h2>
+      <ul>
+        <li><a href="index.html#how-it-works">How it works</a></li>
+        <li><a href="index.html#ai-reports">Field reports</a></li>
+        <li><a href="safety-training-software.html">Safety training courses</a></li>
+        <li><a href="safety-bench.html">Safety Bench</a></li>
+        <li><a href="back-office-for-safety-consulting-firms.html">Back office, run for you</a></li>
+      </ul>
+    </div>
+    <div class="st-footer-col">
+      <h2>Compare</h2>
+      <ul>
+        <li><a href="software-for-safety-consulting-firms.html">SafetyCulture + monday.com</a></li>
+        <li><a href="safetyculture-alternative.html">SafetyCulture alternative</a></li>
+        <li><a href="sitedocs-alternative.html">SiteDocs alternative</a></li>
+        <li><a href="safety-reports-alternative.html">Safety Reports alternative</a></li>
+        <li><a href="lc360-alternative.html">LC360 alternative</a></li>
+        <li><a href="spotrisk-alternative.html">SpotRisk alternative</a></li>
+      </ul>
+    </div>
+    <div class="st-footer-col">
+      <h2>Resources</h2>
+      <ul>
+        <li><a href="blog/">Blog</a></li>
+        <li><a href="help">Help center</a></li>
+        <li><a href="changelog">Changelog</a></li>
+        <li><a href="resources/ehs-guide/">Free guides</a></li>
+        <li><a href="whitepaper.html">The Closeout Gap report</a></li>
+        <li><a href="quiz.html">AI readiness quiz</a></li>
+        <li><a href="get-started.html?interest=pilot#pilot">Start a pilot</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="st-footer-base">
+    <a href="mailto:support@usesafelytrack.com">support@usesafelytrack.com</a>
+    <a href="https://app.usesafelytrack.com">Log in</a>
+    <a href="privacy">Privacy</a>
+    <a href="security">Security</a>
+    <a href="https://status.usesafelytrack.com">Status</a>
+    <a href="changelog">Changelog</a>
+    <span>© 2026 Safely Track LLC</span>
+  </div>
+</footer>
+<!-- site-footer:end -->
+</body>
+</html>

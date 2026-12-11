@@ -27,6 +27,8 @@ const PAGES = [
   ['whitepaper.html', 'monthly', '0.6'],
   ['privacy', 'yearly', '0.3'],
   ['security', 'yearly', '0.3'],
+  ['help', 'monthly', '0.5'],
+  ['changelog', 'weekly', '0.4'],
   ['resources/ehs-guide/', 'monthly', '0.5'],
   ['resources/ehs-guide/consultant/', 'monthly', '0.5'],
   ['resources/ehs-guide/loss-control/', 'monthly', '0.5'],
